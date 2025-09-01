@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard Admin - Gastos Casa</title>
+  <link rel="stylesheet" href="css/Dstyles.css">
+  <script type="module" src="js/admin.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Dashboard - Admin</h1>
+    <button id="logoutBtn" class="btn-logout">Cerrar Sesión</button>
+  </header>
+
+  <main class="admin">
+    <section class="add-expense">
+      <h2>Agregar gastos del mes</h2>
+      <form id="expenseForm">
+        <label>Luz (€): <input type="number" id="luz" required /></label>
+        <label>Internet (€): <input type="number" id="internet" required /></label>
+        <label>Agua (€): <input type="number" id="agua" required /></label>
+        <label>Gas (€): <input type="number" id="gas" required /></label>
+        <label>Aquaservice (€): <input type="number" id="aquaservice" required /></label>
+        <button type="submit">Guardar Mes</button>
+      </form>
+    </section>
+
+    <section class="expense-history">
+      <h2>Historial de meses</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Mes</th>
+            <th>Luz</th>
+            <th>Internet</th>
+            <th>Agua</th>
+            <th>Gas</th>
+            <th>Aquaservice</th>
+            <th>Total</th>
+            <th>Por persona</th>
+          </tr>
+        </thead>
+        <tbody id="expenseTable"></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

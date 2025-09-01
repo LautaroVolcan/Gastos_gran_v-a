@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login - House Expenses</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Contenedor principal -->
+  <main class="login">
+    <section class="login-card">
+      <h1>House Expenses</h1>
+
+      <form id="loginForm" class="stack">
+        <!-- Campo email -->
+        <div class="field full">
+          
+          <input type="email" id="email" class="input" placeholder="Email" required />
+        </div>
+
+        <!-- Campo password -->
+        <div class="field full">
+      
+          <input type="password" id="password" class="input" placeholder="Contraseña" required />
+        </div>
+
+        <!-- Botón -->
+        <div class="actions">
+          <button type="submit" class="btn btn-primary">Ingresar</button>
+        </div>
+      </form>
+
+      <!-- Mensaje de error -->
+      <p id="errorMessage" class="error"></p>
+    </section>
+  </main>
+
+  <!-- Scripts -->
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>
+

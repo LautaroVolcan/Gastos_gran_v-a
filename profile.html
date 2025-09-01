@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mi Perfil - Gastos Compartidos</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/profile.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-container">
+      <h1 class="logo">Gastos Compartidos</h1>
+      <button id="logoutBtn" class="btn btn-logout">Cerrar Sesión</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 class="section-title">Mi historial de pagos</h2>
+      <div class="table-container">
+        <table class="styled-table">
+          <thead>
+            <tr>
+              <th>Mes</th>
+        
+            <th>Luz</th>
+            <th>Internet</th>
+            <th>Agua</th>
+            <th>Gas</th>
+            <th>Aquaservice</th>
+              <th>Total del mes</th>
+              <th>Mi parte</th>
+            </tr>
+          </thead>
+          <tbody id="myExpensesTable">
+            <!-- Los datos se insertan dinámicamente -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+
